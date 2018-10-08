@@ -1,4 +1,4 @@
-Welcome to the business-logic-patterns wiki!
+### ビジネスロジックパターン wiki にようこそ！
 
 - [[サンプルアプリケーション|サンプルアプリケーション]]
 - [[設計のガイドライン|設計ガイドライン]]
